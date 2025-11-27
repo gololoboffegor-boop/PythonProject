@@ -25,7 +25,7 @@ void GameSettingsForm::InitializeComponent()
     titleLabel->TextAlign = ContentAlignment::MiddleCenter;
     this->Controls->Add(titleLabel);
 
-    // Быстрая игра
+    // Быстрая игр
     quickGameCheckBox = gcnew CheckBox();
     quickGameCheckBox->Text = L"Быстрая игра (1 раунд, кто дольше продержится)";
     quickGameCheckBox->Size = Drawing::Size(350, 30);
