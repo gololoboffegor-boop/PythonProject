@@ -15,7 +15,7 @@ void GameSettingsForm::InitializeComponent()
     this->BackColor = Color::LightYellow;
     this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
 
-    // Заголовок
+    // Заголово
     Label^ titleLabel = gcnew Label();
     titleLabel->Text = L"Настройки игры";
     titleLabel->Size = Drawing::Size(300, 30);
